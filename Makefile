@@ -42,3 +42,7 @@ pull-prod:
 with-%:
 	@$(PYTHON) -c "import $*" 2>/dev/null || $(PIP) install $*
 
+
+
+.PHONY: db
+db: ; @cat -- README.md
